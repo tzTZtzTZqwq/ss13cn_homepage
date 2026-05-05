@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <path style="vector-effect: non-scaling-stroke; stroke-width: 2px; fill: rgb(100, 100, 100);" d="M 18.164 20.58 L 18.164 43.529 L 18.655 44.02 L 25.725 44.02 L 26.214 43.531 L 26.214 30.881 L 35.415 44.032 L 35.904 44.314 L 45.113 44.314 L 45.821 43.606 L 45.821 20.357 L 45.376 19.912 L 38.221 19.912 L 37.489 20.427 L 37.473 33.107 L 28.279 20.019 L 27.832 19.693 L 18.888 19.693 L 18.164 20.58 Z"/>
+  <path style="vector-effect: non-scaling-stroke; fill: rgb(100, 100, 100);" d="M 47.766 33.848 L 47.766 43.805 L 48.268 44.307 L 57.186 44.307 L 57.768 43.944 L 58.229 43.456 L 58.305 42.756 L 58.229 42.11 L 47.766 33.848 Z"/>
+  <path style="vector-effect: non-scaling-stroke; transform-origin: 10.894px 25.01px; fill: rgb(100, 100, 100);" d="M 5.624 19.781 L 5.624 29.738 L 6.126 30.24 L 15.044 30.24 L 15.626 29.877 L 16.087 29.389 L 16.163 28.689 L 16.087 28.043 L 5.624 19.781 Z" transform="matrix(-1, 0, 0, -1, 0, 0.000001)"/>
+</svg>
